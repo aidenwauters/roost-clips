@@ -1,6 +1,8 @@
 """Fetch a modest library of vertical background clips from Pixabay (run by GitHub Actions).
 Pixabay rules: cache results, no systematic mass downloads. So: few queries, 3 clips each, skip ones we have."""
-import os, json, subprocess, time, urllib.request, urllib.parse
+import os, json, subprocess, time, urllib.request, urllib.parse, urllib.error
+UA = {'User-Agent': 'Mozilla/5.0 (roost-clips background fetcher; +https://roostsplit.com)'}
+def get(url): return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60)
 KEY = os.environ['PIXABAY_API_KEY']
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BG = os.path.join(ROOT, 'tools', 'bg'); os.makedirs(BG, exist_ok=True)
@@ -12,7 +14,9 @@ PER = int(os.environ.get('PER_TERM', '3'))
 for term in [t.strip() for t in open(os.path.join(ROOT, 'tools', 'bg_terms.txt')) if t.strip()]:
     q = urllib.parse.urlencode({'key': KEY, 'q': term, 'safesearch': 'true', 'per_page': 20, 'video_type': 'film'})
     try:
-        data = json.load(urllib.request.urlopen('https://pixabay.com/api/videos/?' + q, timeout=30))
+        data = json.load(get('https://pixabay.com/api/videos/?' + q))
+    except urllib.error.HTTPError as e:
+        print('search failed', term, e.code, e.read()[:200]); continue
     except Exception as e:
         print('search failed', term, e); continue
     got = sum(1 for e in idx if e['term'] == term)
@@ -23,7 +27,7 @@ for term in [t.strip() for t in open(os.path.join(ROOT, 'tools', 'bg_terms.txt')
         if not v or not v.get('url'): continue
         raw = f'/tmp/{h["id"]}.mp4'; out = os.path.join(BG, f'{h["id"]}.mp4')
         try:
-            urllib.request.urlretrieve(v['url'], raw)
+            open(raw, 'wb').write(get(v['url']).read())
             # crop to 9:16, 720x1280, 30fps, max 14s, no audio, small file
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-t', '14', '-an', '-vf',
                             'scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,fps=30',
