@@ -7,13 +7,23 @@ from chat import W, H, BLUE, CORAL, INK, SOFT, font, wrap, rr, ease, draw_end
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCREENS = os.path.join(HERE, 'screens')
 DARK = (0.043, 0.051, 0.078)
-CARD = (0.11, 0.125, 0.17)
+CARD = (0.09, 0.10, 0.14)
 GOOD = (0.24, 0.81, 0.56)
 BAD = (1, 0.42, 0.36)
 END_LEN = 3.2
 
 
+BGFRAME = {'surf': None}   # set by make_batch when a background video is playing
+
+
 def bg(c, t, base=DARK, glow=BLUE):
+    if BGFRAME['surf'] is not None:
+        c.set_source_surface(BGFRAME['surf'], 0, 0); c.paint()
+        # darken so white text always reads, heavier at top and bottom where text sits
+        g = cairo.LinearGradient(0, 0, 0, H)
+        g.add_color_stop_rgba(0, 0, 0, 0, .72); g.add_color_stop_rgba(.45, 0, 0, 0, .52); g.add_color_stop_rgba(1, 0, 0, 0, .75)
+        c.set_source(g); c.paint()
+        return
     c.set_source_rgb(*base); c.paint()
     for i, (cx, cy, r) in enumerate(((300, 500, 700), (850, 1400, 800))):
         x = cx + 60 * math.sin(t * .4 + i * 2); y = cy + 50 * math.cos(t * .33 + i)
