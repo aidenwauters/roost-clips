@@ -124,7 +124,12 @@ def draw_end(c, script, u):
     def ctext(txt, y, size, bold, col, a):
         font(c, size, bold); e = c.text_extents(txt); c.move_to((W - e[4]) / 2, y); c.set_source_rgba(*col, a); c.show_text(txt)
     k2 = ease((u - 0.25) / 0.4); k3 = ease((u - 0.55) / 0.4)
-    ctext(script['end1'], 900, 84, True, (1, 1, 1), k2)
+    hs = 84
+    while hs > 52:
+        font(c, hs, True)
+        if c.text_extents(script['end1'])[4] <= 960: break
+        hs -= 4
+    ctext(script['end1'], 900, hs, True, (1, 1, 1), k2)
     font(c, 44)
     for i, l in enumerate(wrap(c, script['end2'], 860)):
         ctext(l, 990 + i * 60, 44, False, (.84, .87, 1), k2)
