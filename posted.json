@@ -138,5 +138,55 @@
   "bg": "",
   "queued_at": "2026-12-17T19:30:00Z",
   "method": "draft"
+ },
+ {
+  "file": "Roost-chat-sibling-gift-20261221.mp4",
+  "hook": "the sibling who never pays for the gift",
+  "format": "chat",
+  "channel": "tiktok",
+  "caption": "tag the sibling who still owes for the family gift 👀 Every Roost expense has a paid-back checklist, so everyone sees who tapped \"I paid\". Link in bio 🏠 #siblings #familygroupchat #splitthebill #giftideas #familyproblems",
+  "bg": null,
+  "queued_at": "2026-12-22T00:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-pov-security-deposit-20261221.mp4",
+  "hook": "POV: the security deposit came back",
+  "format": "pov",
+  "channel": "tiktok",
+  "caption": "who gets the deposit back when half the house already moved out? 😬 Roost logs who paid every expense, so move-out math takes a minute. Link in bio 🏠 #securitydeposit #moveout #roommates #apartmentlife #renting",
+  "bg": "108690.mp4",
+  "queued_at": "2026-12-22T00:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-chat-ski-trip-20261221.mp4",
+  "hook": "every ski trip group chat ever",
+  "format": "chat",
+  "channel": "instagram",
+  "caption": "tag the friend who rents literally everything on the ski trip ⛷️ Roost Pro gives every trip its own group, separate from your home's bills. Link in bio 🏔️ #skitrip #friendstrip #grouptravel #splitthebill #wintertrip",
+  "bg": null,
+  "queued_at": "2026-12-22T00:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-tips-utilities-monthly-20261221.mp4",
+  "hook": "3 ways to stop fighting over utilities",
+  "format": "tips",
+  "channel": "instagram",
+  "caption": "save this before the winter electric bill hits 🥶 Roost asks for the amount on the day a changing bill is due, then splits it. Link in bio 🏠 #utilities #roommatetips #moneytips #apartmentlife #splitbills",
+  "bg": "42014.mp4 / 112514.mp4 (thermostat)",
+  "queued_at": "2026-12-22T00:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-demo-grocery-list-20261221.mp4",
+  "hook": "We stopped texting \"are we out of milk\"",
+  "format": "demo",
+  "channel": "instagram",
+  "caption": "who's always the one out of milk in your place? 🥛 Roost's shared list turns what you bought into one split expense. Link in bio 🛒 #groceries #roommates #sharedlist #householdtips #apartmentliving",
+  "bg": null,
+  "queued_at": "2026-12-22T00:35:00Z",
+  "method": "queue"
  }
 ]
