@@ -308,5 +308,145 @@
   "bg": null,
   "queued_at": "2026-12-24T19:40:00Z",
   "method": "queue"
+ },
+ {
+  "file": "Roost-chat-bachelor-weekend-20261228.mp4",
+  "hook": "the bachelor weekend deposit",
+  "format": "chat",
+  "channel": "tiktok",
+  "caption": "tag the friend who always ends up fronting the cabin 🎳 Roost Pro gives every trip its own group and works out who pays who when you're home. Link in bio 🍻 #bachelorparty #grouptrip #friends #splitthebill #weekendtrip",
+  "bg": null,
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-chat-toilet-paper-20261228.mp4",
+  "hook": "the toilet paper standoff",
+  "format": "chat",
+  "channel": "tiktok",
+  "caption": "be honest: who in your place bought the last pack? 🧻 Roost's shared list and \"who's up next\" keep house supplies fair. Link in bio 🏠 #roommates #apartmentlife #roommateproblems #adulting #sharedliving",
+  "bg": null,
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-pov-january-budget-20261228.mp4",
+  "hook": "POV: the house made a january budget",
+  "format": "pov",
+  "channel": "tiktok",
+  "caption": "how long did your house's january budget last? 🛒 Roost Pro sets budgets by category and alerts you before you blow them. Link in bio 💸 #budgeting #newyearsresolution #groceries #roommates #moneytips",
+  "bg": "50622.mp4",
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-list-roommate-resolutions-20261228.mp4",
+  "hook": "Roommate new year's resolutions, ranked",
+  "format": "list",
+  "channel": "tiktok",
+  "caption": "which resolution is your roommate breaking first? 🎆 Roost tracks who owes what so paying people back actually happens. Link in bio 🏠 #newyear #resolutions #roommates #roommatelife #apartmentliving",
+  "bg": "5278.mp4",
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-debate-faster-wifi-20261228.mp4",
+  "hook": "Who pays for the faster wifi?",
+  "format": "debate",
+  "channel": "tiktok",
+  "caption": "A or B? the gamer roommate is reading the comments 🎮 Roost splits any bill evenly, by percent or by shares, every month. Link in bio 📶 #roommates #wifi #gamer #bills #splitthebill",
+  "bg": "174003.mp4",
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-tips-costco-run-20261228.mp4",
+  "hook": "How to split a bulk store run",
+  "format": "tips",
+  "channel": "tiktok",
+  "caption": "send this to whoever does the bulk store runs 🛒 Roost Pro splits receipts item by item and shows who's up next to pay. Link in bio ✅ #groceryhaul #bulkbuying #roommates #moneytips #budgettips",
+  "bg": "113990.mp4",
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-demo-monthly-report-20261228.mp4",
+  "hook": "What our house spent in December",
+  "format": "demo",
+  "channel": "tiktok",
+  "caption": "do you know what your house spent this month? 📊 Roost Pro's monthly report shows every category and who paid. Link in bio 🏠 #roommates #budgeting #householdbills #moneytips #apartmentlife",
+  "bg": null,
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-chat-new-couch-20261228.mp4",
+  "hook": "the couch we \"both\" picked",
+  "format": "chat",
+  "channel": "instagram",
+  "caption": "tag your partner who \"picked it together\" 🛋️ Roost splits anything evenly or by percent, so every big buy stays fair. Link in bio 🏡 #movingin #couplegoals #firstapartment #couplesfinance #splitthebill",
+  "bg": null,
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-chat-holiday-dinner-20261228.mp4",
+  "hook": "who paid for holiday dinner?",
+  "format": "chat",
+  "channel": "instagram",
+  "caption": "every family has a Dad who bought the ice 🎄 Roost logs every holiday cost and shows each person their share, free. Link in bio 🦃 #familychat #holidaydinner #siblings #familyfunny #splitthebill",
+  "bg": null,
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-pov-trip-currency-20261228.mp4",
+  "hook": "POV: splitting a trip in two currencies",
+  "format": "pov",
+  "channel": "instagram",
+  "caption": "who's the friend doing exchange rates on vacation? 🌊 Roost Pro logs trip costs in any currency and settles everyone up. Link in bio ✈️ #grouptrip #travelwithfriends #vacation #travelhacks #splitthebill",
+  "bg": "24216.mp4",
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-list-dorm-splits-20261228.mp4",
+  "hook": "Dorm costs nobody splits fairly",
+  "format": "list",
+  "channel": "instagram",
+  "caption": "which one started a fight in your dorm? 🍕 Roost is free for unlimited expenses, so even the small stuff gets split. Link in bio 🎓 #collegelife #dormlife #collegeroommate #freshman #studentbudget",
+  "bg": "32708.mp4",
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-debate-private-bathroom-20261228.mp4",
+  "hook": "Private bathroom = higher rent?",
+  "format": "debate",
+  "channel": "instagram",
+  "caption": "A or B? drop your answer before your roommates do 🚿 Roost Pro splits rent by room size or income, or your own percentages. Link in bio 🏠 #roommates #rent #apartmenthunting #renting #splittingrent",
+  "bg": "11294.mp4",
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-tips-midmonth-moveout-20261228.mp4",
+  "hook": "Moving out mid-month? Split it right",
+  "format": "tips",
+  "channel": "instagram",
+  "caption": "save this for your next mid-month move-out 📦 Roost works out the fewest payments so everyone leaves settled. Link in bio 🔑 #movingout #roommates #rent #moneytips #movingday",
+  "bg": "50628.mp4",
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-demo-remind-friend-20261228.mp4",
+  "hook": "How I get paid back without asking",
+  "format": "demo",
+  "channel": "instagram",
+  "caption": "tag the friend who still owes you from the summer 💸 Roost Pro writes a friendly payment reminder, ready to text. Link in bio 🔔 #friends #moneytips #paymeback #splitthebill #adulting",
+  "bg": null,
+  "queued_at": "2026-12-28T19:35:00Z",
+  "method": "queue"
  }
 ]
