@@ -448,5 +448,145 @@
   "bg": null,
   "queued_at": "2026-12-28T19:35:00Z",
   "method": "queue"
+ },
+ {
+  "file": "Roost-chat-pizza-slices-20261231.mp4",
+  "hook": "nobody ate more than one slice, apparently",
+  "format": "chat",
+  "channel": "tiktok",
+  "caption": "tag the friend who \"only had one slice\" 🍕 Roost logs every shared order free, and everyone taps \"I paid\" when they're square. Link in bio #pizzanight #roommates #splitthebill #friendgroup #collegelife",
+  "bg": "none",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-chat-family-phone-plan-20261231.mp4",
+  "hook": "who's paying mom back for the family plan",
+  "format": "chat",
+  "channel": "tiktok",
+  "caption": "send this to the family member who \"paid in march, i think\" 📱 Roost posts the family plan as a monthly bill and everyone checks off their part. Link in bio #familyplan #momlife #siblings #familygroupchat #bills",
+  "bg": "none",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-pov-dish-soap-buyer-20261231.mp4",
+  "hook": "POV: you're the one who always buys soap",
+  "format": "pov",
+  "channel": "tiktok",
+  "caption": "be honest, are you the dish soap roommate? 🧽 Roost's shared grocery list shows what's out so the same person isn't always buying it. Link in bio #roommates #apartmentlife #roommateproblems #householdchores #pov",
+  "bg": "38116.mp4",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-list-payback-excuses-20261231.mp4",
+  "hook": "Excuses for not paying you back, ranked",
+  "format": "list",
+  "channel": "tiktok",
+  "caption": "which excuse have you heard the most? comment the number 👇 Every Roost expense has a paid-back checklist, and Pro sends the reminder for you. Link in bio #paymeback #friends #moneytalk #splitthebill #relatable",
+  "bg": "202987.mp4",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-debate-gas-money-car-20261231.mp4",
+  "hook": "Does the roommate with a car get gas money?",
+  "format": "debate",
+  "channel": "tiktok",
+  "caption": "A or B? tag the roommate who always drives 🚗 Add gas in Roost and split it evenly or only between who rode along. Link in bio #roommates #gasmoney #carpool #groceryrun #splitthebill",
+  "bg": "5715.mp4",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-tips-couples-cabin-20261231.mp4",
+  "hook": "Couples + singles: split a cabin fairly",
+  "format": "tips",
+  "channel": "tiktok",
+  "caption": "save this before the cabin group chat gets heated 🏔️ Roost splits by person, percent or shares, and Pro keeps each trip in its own group. Link in bio #cabintrip #skitrip #friendstrip #couplesandsingles #traveltips",
+  "bg": "7418.mp4",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-demo-smoothie-itemized-20261231.mp4",
+  "hook": "Who ordered the $14 smoothie?",
+  "format": "demo",
+  "channel": "tiktok",
+  "caption": "send this to whoever orders the $14 smoothie 🥤 Roost Pro splits a scanned receipt item by item so you only pay for what you had. Link in bio #receiptsplit #roommates #brunch #splitthebill #moneyhacks",
+  "bg": "none",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-chat-80-cent-request-20261231.mp4",
+  "hook": "the friend who requests 80 cents back",
+  "format": "chat",
+  "channel": "instagram",
+  "caption": "tag the friend with a ledger 📒 Roost nets out everyone's tabs and works out the fewest payments to settle up. Link in bio #besties #friendgroup #splitthebill #moneytalk #relatable",
+  "bg": "none",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-chat-moving-truck-20261231.mp4",
+  "hook": "who's paying for the moving truck",
+  "format": "chat",
+  "channel": "instagram",
+  "caption": "does carrying the couch count as payment? 🛋️ Add every moving cost to Roost and everyone checks off what they've paid. Link in bio #movingday #newapartment #roommates #firstapartment #movingout",
+  "bg": "none",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-pov-living-with-sister-20261231.mp4",
+  "hook": "POV: you moved in with your sister",
+  "format": "pov",
+  "channel": "instagram",
+  "caption": "send this to your sister. she knows what she did 👀 Roost splits groceries and bills between siblings so nobody needs mom to referee. Link in bio #siblings #sisters #livingwithsiblings #roommates #pov",
+  "bg": "200666.mp4",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-list-couple-money-fights-20261231.mp4",
+  "hook": "Couple money fights, ranked",
+  "format": "list",
+  "channel": "instagram",
+  "caption": "which one is your #1? tag your partner 💑 Roost splits shared costs your way and shows who's up next to pay. Link in bio #couples #movingin #couplegoals #relationshipmemes #moneytalk",
+  "bg": "15305.mp4",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-debate-hired-cleaner-20261231.mp4",
+  "hook": "Messier roommate pays more for a cleaner?",
+  "format": "debate",
+  "channel": "instagram",
+  "caption": "A or B? the messy roommate is watching the comments 🧹 Roost splits any bill evenly, by percent or by shares, and recurring ones post every month. Link in bio #roommates #cleaning #apartmentlife #roommateproblems #bills",
+  "bg": "5644.mp4",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-tips-trip-left-early-20261231.mp4",
+  "hook": "Someone left the trip early? Split it right",
+  "format": "tips",
+  "channel": "instagram",
+  "caption": "save this for the friend who always leaves the trip early 🏖️ Roost splits by shares so nights stayed count, and Pro adds trip groups in any currency. Link in bio #beachtrip #friendstrip #traveltips #grouptrip #springbreak",
+  "bg": "227567.mp4",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
+ },
+ {
+  "file": "Roost-demo-new-house-setup-20261231.mp4",
+  "hook": "Setting up our new place took a minute",
+  "format": "demo",
+  "channel": "instagram",
+  "caption": "new place, new rules: nobody keeps score in their head 🏠 Roost posts rent and utilities on their own and chore points decide who's up next. Link in bio #newapartment #roommates #choresharing #firstapartment #apartmentlife",
+  "bg": "none",
+  "queued_at": "2026-12-31T19:35:00-05:00",
+  "method": "queue"
  }
 ]
